@@ -51,6 +51,8 @@ codex mcp get agent_vocal_studio
 ## 安装与启动
 
 1. [下载 v0.99.4 Windows x64 ZIP](https://github.com/Misaoys/agent-vocal-studio/releases/download/v0.99.4/Agent-Vocal-Studio-0.99.4-Windows-x64.zip) 并完整解压到可写目录。 [查看发布说明和 SHA-256](https://github.com/Misaoys/agent-vocal-studio/releases/tag/v0.99.4)
+
+    当前 Windows 下载包是 v0.99.4；四套内置鼓组已合并到 `main`，尚未包含在此 ZIP 中。
 2. 双击 `启动歌声编辑器.vbs`，或打开 `bin/agent-vocal-desktop.exe`。界面依赖 Windows 的 [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/#download-section)。
 3. 需要采样乐器时，在解压目录运行 `安装乐器音源.ps1`。需要合成歌声时，运行 `安装本地歌声引擎.ps1` 配置 VOICEVOX，或按 [OpenUtau 适配器指南](adapters/openutau/README.md) 配置日语 Classic 声库。音源分别适用各自的条款。
 
@@ -58,7 +60,7 @@ codex mcp get agent_vocal_studio
 
 ## 编辑器
 
-鼓组轨的「音色」可以在四套原创内置鼓组之间切换，无需下载音源：暖电子（短底鼓和暗镲，默认）、干电子（硬朗短促，适合密集段落）、软鼓（低频更圆、尾音更柔）、碎拍（断续拍手与电子短击，适合故障填充）。换音色不改节奏或音符；旧工程选择的鼓组不变。安装 GeneralUser GS 后仍可选传统鼓组。内置鼓组支持 GM 35–81、力度及 MIDI 音量、声像和表情。原生工程保留具体音色；WAV 使用真实音色，MIDI 只导出音符、控制与相近的通用鼓组程序号，不包含声音。
+**仅 `main` 源码构建版（尚未发布到 v0.99.4 ZIP）。** 鼓组轨的「音色」可以在四套原创内置鼓组之间切换，无需下载音源：暖电子（短底鼓和暗镲，默认）、干电子（硬朗短促，适合密集段落）、软鼓（低频更圆、尾音更柔）、碎拍（断续拍手与电子短击，适合故障填充）。换音色不改节奏或音符；旧工程选择的鼓组不变。安装 GeneralUser GS 后仍可选传统鼓组。内置鼓组支持 GM 35–81、力度及 MIDI 音量、声像和表情。原生工程保留具体音色；WAV 使用真实音色，MIDI 只导出音符、控制与相近的通用鼓组程序号，不包含声音。
 
 编排和钢琴卷帘跟随播放游标滚动。当前编辑轨在编排区和混音器同步高亮，显示「编辑中」。多轨框选用虚线标出范围。
 
